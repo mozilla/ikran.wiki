@@ -9,12 +9,14 @@ The code is released under the [Mozilla Public License](http://www.mozilla.org/M
 ### SIP is a broad specification with many extensions, will Ikran support all of RFC 3261?
 The design goal with Ikran's SIP stack is interoperability.  To best meet the design goal, the Ikran SIP stack will support a subset of the SIP user agent methods. 
 Namely:
+
 * INVITE
 * REGISTER
 * BYE
 * ACK
 * CANCEL
 * UPDATE
+
 More information on SIP can be found within [RFC 3261](http://tools.ietf.org/html/rfc3261) for the UPDATE method, more information can be found in [RFC 3311](http://tools.ietf.org/html/rfc3311).
 
 ###What IPPBXs will Ikran inter-operate with? 
