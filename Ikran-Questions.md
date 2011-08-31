@@ -23,9 +23,8 @@ More information on SIP can be found within [RFC 3261](http://tools.ietf.org/htm
 * More coming soon
 
 ##Ikran Codec Questions
----
-##What audio/video codecs will Ikran support?
-Ikran supports the iLBC audio codec and the VP8 video codec
+###What audio/video codecs will Ikran support?
+Ikran will leverage the codecs from the [WebRTC](http://webrtc.org) effort.  This means initially Ikran will support the the iLBC audio codec and the VP8 video codec.  As the IETF web-rtc codec specifications solidify, there will likely be additional audio codec support for: PCMA/PCMA, DTMF telephony tones and signals and Opus.
 
 
 
