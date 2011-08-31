@@ -1,4 +1,3 @@
-
 ##Ikran SIP Questions
 ---
 ### Where did the SIP stack come from?
@@ -16,12 +15,12 @@ Namely:
 * ACK
 * CANCEL
 * UPDATE
-More information on SIP can be found within [RFC 3261](http://tools.ietf.org/html/rfc3261) for the UPDATE method, more information can be found in [RFC 3311](http://tools.ietf.org/html/rfc3311)
+More information on SIP can be found within [RFC 3261](http://tools.ietf.org/html/rfc3261) for the UPDATE method, more information can be found in [RFC 3311](http://tools.ietf.org/html/rfc3311).
 
 ###What IPPBXs will Ikran inter-operate with? 
 * Cisco Unified Communications Manager
 * Asterisk PBX
-* More coming soon...
+* More coming soon
 
 ##Ikran Codec Questions
 ---
