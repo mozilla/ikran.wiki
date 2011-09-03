@@ -7,8 +7,9 @@ Cisco Systems has open sourced and contributed the code from their enterprise SI
 The code is released under the [Mozilla Public License](http://www.mozilla.org/MPL/) 
 
 ### SIP is a broad specification with many extensions, will Ikran support all of RFC 3261?
-The design goal with Ikran's SIP stack is interoperability.  To best meet the design goal, the Ikran SIP stack will support a subset of the SIP user agent methods. 
-Namely:
+The design goal with Ikran's SIP stack is interoperability.  To best meet the design goal, the Ikran SIP stack will support a subset of the SIP user agent methods.  
+
+Supported SIP Methods:
 
 * INVITE
 * REGISTER
