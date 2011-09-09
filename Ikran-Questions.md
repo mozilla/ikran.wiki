@@ -55,10 +55,6 @@ Supported Features:
 ###What audio/video codecs will Ikran support?
 Ikran will leverage the codecs from the [WebRTC](http://webrtc.org) effort.  This means initially Ikran will support the the iLBC audio codec and the VP8 video codec.  As the IETF web-rtc codec specifications solidify, there will likely be additional audio codec support for: PCMA/PCMA, DTMF telephony tones and signals and Opus.
 
-##Ikran Project Details
-* What are the anticipated project milestones? 
-* What is the expected timeframe of the project?
-* For testing purposes, is there anything Cisco can provide that can be leveraged on this project?
 
 
 
