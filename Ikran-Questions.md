@@ -16,9 +16,34 @@ Supported SIP Methods:
 * BYE
 * ACK
 * CANCEL
+* PUBLISH
+* SUBSCRIBE
+* REFER
+* INFO
+* OPTIONS
 * UPDATE
 
 More information on SIP can be found within [RFC 3261](http://tools.ietf.org/html/rfc3261) for the UPDATE method, more information can be found in [RFC 3311](http://tools.ietf.org/html/rfc3311).
+
+###What features are available in the SIP stack
+Ikran has a minimal set of basic phone features.  A possible design goal here would be to provide a means to extend this basic feature set via the JavaScript API such that new or custom functionality could be added without needing to modify the underlying SIP stack codebase.  
+
+Supported Features:
+
+* Line Registration
+* Register Keep-Alive
+* Transport Protocols
+* Basic Call
+* Hold/Resume 
+* Attended Transfer 
+* Blind Transfer
+* 3-Way Call (locally mixed)
+* Call Forward (all, busy)
+* Message Waiting Indication 
+* Roster
+* KPML (Key Press Markup Language) Digit Dialing
+* Out-of-band DTMF
+* Music On Hold
 
 ###What IPPBXs will Ikran inter-operate with? 
 * Cisco Unified Communications Manager
