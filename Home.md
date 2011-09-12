@@ -6,6 +6,6 @@ Welcome to the Ikran wiki!
 * For testing purposes, is there anything Cisco can provide that can be leveraged on this project?
 
 ##Ikran FAQs
-[Ikran Questions](Ikran Questions)
+[Ikran Questions](Ikran-Questions)
 
 
