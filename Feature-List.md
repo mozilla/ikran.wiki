@@ -2,8 +2,8 @@
 
 * Simple P2P mode
 * Configuration Property Bag
-* Line Registration
-* Register Keepalive 
+* Line Registration - **Complete**
+* Register Keepalive - **Complete** 
 * Transport Protocols (udp,tcp,tls)
 * Basic Call - Audio & Video - **Complete**
 * Hold/Resume 
