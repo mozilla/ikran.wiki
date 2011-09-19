@@ -6,6 +6,6 @@ Welcome to the Ikran wiki!
 * For testing purposes, is there anything Cisco can provide that can be leveraged on this project?
 
 ##Ikran FAQs
-[Ikran Questions](https://github.com/mozilla/ikran/wiki/Ikran-Questions)
-[Feature List](https://github.com/mozilla/ikran/wiki/Feature-List)
+* [Ikran Questions](https://github.com/mozilla/ikran/wiki/Ikran-Questions)
+* [Feature List](https://github.com/mozilla/ikran/wiki/Feature-List)
 
