@@ -1,5 +1,11 @@
 ### Ikran Feature List and Status
 
+* OSX 32bit - **Complete**
+* OSX 64bit
+* Linux 32bit - **Complete**
+* Linux 64bit - **Complete**
+* Windows 32bit
+* Windows 64bit
 * Simple P2P mode
 * Configuration Property Bag
 * Line Registration - **Complete**
