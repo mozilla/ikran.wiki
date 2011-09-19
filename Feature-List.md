@@ -5,7 +5,7 @@
 * Line Registration
 * Register Keepalive 
 * Transport Protocols (udp,tcp,tls)
-* Basic Call - Audio & Video
+* Basic Call - Audio & Video - **Complete**
 * Hold/Resume 
 * Attended Transfer
 * Blind transfer 
@@ -18,3 +18,4 @@
 * Out of Band DTMF
 * Caller ID Restrictions
 * Music on Hold 
+* IPv6 Support
