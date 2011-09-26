@@ -8,5 +8,6 @@ Welcome to the Ikran wiki!
 ##Ikran FAQs
 * [Ikran Questions](https://github.com/mozilla/ikran/wiki/Ikran-Questions)
 * [Feature List](https://github.com/mozilla/ikran/wiki/Feature-List)
+* [JavaScript API Reference](https://github.com/mozilla/ikran/JavaScript-API-Reference)
 * [Standards Info](https://github.com/mozilla/ikran/wiki/Standards-Info)
 
