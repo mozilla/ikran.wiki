@@ -1,16 +1,16 @@
 ## JavaScript API Reference
 
 ### Initialization and Configuration
-** window.navigator.service.call **
-** setProperty() **
+* **window.navigator.service.call**
+* **setProperty()**
 ### P2P Mode
-** startP2PMode() **
-** placeP2PCall() **
+* **startP2PMode()**
+* **placeP2PCall()**
 ### Using Proxy Server
-** registerUser() **
-** placeCall() **
+* **registerUser()**
+* **placeCall()**
 ### Answering
-** answerCall() **
+* **answerCall()**
 ### Shutdown
-** hangupCall() **
-** unregisterUser() **
+* **hangupCall()**
+* **unregisterUser()**
