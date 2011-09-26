@@ -9,7 +9,7 @@ For example - "let ikran = window.navigator.service.call".  If the variable "ikr
 
 setProperty is used to change an internal variable from its default value.  Current property names are:
 * LocalVoipPort - default 5060
-* RemoveVoipPort - default 5060
+* RemoteVoipPort - default 5060
 
 ### P2P Mode
 * **startP2PMode(dn, callback)**
