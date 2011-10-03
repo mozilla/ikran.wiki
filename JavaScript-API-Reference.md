@@ -29,6 +29,9 @@ Initiates a call to a peer listening with startP2PMode().  "dn" is the identifie
 ### Answering
 * **answerCall(ctx, callback)**
 
+### DTMF
+* **sendDigits('123#')**
+
 ### Shutdown
 * **hangupCall()**
 * **unregisterUser()**
