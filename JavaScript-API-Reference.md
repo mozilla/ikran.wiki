@@ -31,6 +31,7 @@ Initiates a call to a peer listening with startP2PMode().  "dn" is the identifie
 
 ### DTMF
 You must be on an active call to send DTMF digits. Can send 1 or many digits using sendDigits.
+
 * **sendDigits('123#')**
 
 ### Shutdown
