@@ -6,7 +6,7 @@
 * Linux 64bit - **Complete**
 * Windows 32bit
 * Windows 64bit
-* Simple P2P mode
+* Simple P2P mode - **Complete**
 * Configuration Property Bag
 * Line Registration - **Complete**
 * Register Keepalive - **Complete** 
@@ -21,7 +21,7 @@
 * Pre-Connect Announcements 
 * Roster
 * KPML Digit Dialing 
-* Out of Band DTMF
+* Out of Band DTMF - **Complete**
 * Caller ID Restrictions
 * Music on Hold 
 * IPv6 Support
