@@ -4,7 +4,7 @@
 * OSX 64bit
 * Linux 32bit - **Complete**
 * Linux 64bit - **Complete**
-* Windows 32bit
+* Windows 32bit - **Complete**
 * Windows 64bit
 * Simple P2P mode - **Complete**
 * Configuration Property Bag
