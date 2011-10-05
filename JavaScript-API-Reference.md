@@ -37,7 +37,6 @@ e.g.  Me.setProperty({"localvoipport": 5061, "remotevoipport": 5061});
 e.g.  var version = Me.getProperty("version"); 
 
 
-
 ### Shutdown
 * **hangupCall()**
 * **unregisterUser()**
