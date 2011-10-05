@@ -37,8 +37,11 @@ You must be on an active call to send DTMF digits. Can send one or many digits u
 ### Property API's
 You can get or set properties using setProperty and getProperty.
 
-e.g.  Me.setProperty({"localvoipport": 5061, "remotevoipport": 5061});
-e.g.  var version = Me.getProperty("version");
+* **setProperty(propertyLiteral)**
+* **getProperty(property)**
+
+e.g.  Me.setProperty({"localvoipport": 5061, "remotevoipport": 5061}); **
+e.g.  var version = Me.getProperty("version"); **
 
 ### Shutdown
 * **hangupCall()**
