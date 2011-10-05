@@ -5,12 +5,6 @@
 
 For example - "let ikran = window.navigator.service.call".  If the variable "ikran" is then null, Firefox was unable to load the add-on.
 
-* **setProperty(name, value)**
-
-setProperty is used to change an internal variable from its default value.  Current property names are:
-* LocalVoipPort - default 5060
-* RemoteVoipPort - default 5060
-
 ### P2P Mode
 * **startP2PMode(dn, callback)**
 
@@ -38,10 +32,11 @@ You must be on an active call to send DTMF digits. Can send one or many digits u
 You can get or set properties using setProperty and getProperty.
 
 * **setProperty(propertyLiteral)**
+e.g.  Me.setProperty({"localvoipport": 5061, "remotevoipport": 5061}); 
 * **getProperty(property)**
+e.g.  var version = Me.getProperty("version"); 
 
-**e.g.  Me.setProperty({"localvoipport": 5061, "remotevoipport": 5061}); **
-**e.g.  var version = Me.getProperty("version"); **
+
 
 ### Shutdown
 * **hangupCall()**
