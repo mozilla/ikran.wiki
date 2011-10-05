@@ -29,7 +29,7 @@ You must be on an active call to send DTMF digits. Can send one or many digits u
 * **sendDigits(digits)**
 
 ### Property API's
-You can get or set properties using setProperty and getProperty.
+You can get or set properties using setProperty and getProperty. The properties "localvoipport" and "remotevoipport" are used for configuring the client in peer to peer mode.
 
 * **setProperty(propertyLiteral)**
 e.g.  Me.setProperty({"localvoipport": 5061, "remotevoipport": 5061}); 
