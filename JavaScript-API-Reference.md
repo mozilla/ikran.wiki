@@ -34,6 +34,7 @@ You can get or set properties using setProperty and getProperty. The properties 
 * **setProperty(propertyLiteral)**
 
 e.g.  Me.setProperty({"localvoipport": 5061, "remotevoipport": 5061}); 
+
 * **getProperty(property)**
 
 e.g.  var version = Me.getProperty("version"); 
