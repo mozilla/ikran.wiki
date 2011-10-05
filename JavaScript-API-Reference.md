@@ -40,8 +40,8 @@ You can get or set properties using setProperty and getProperty.
 * **setProperty(propertyLiteral)**
 * **getProperty(property)**
 
-e.g.  Me.setProperty({"localvoipport": 5061, "remotevoipport": 5061}); **
-e.g.  var version = Me.getProperty("version"); **
+**e.g.  Me.setProperty({"localvoipport": 5061, "remotevoipport": 5061}); **
+**e.g.  var version = Me.getProperty("version"); **
 
 ### Shutdown
 * **hangupCall()**
