@@ -7,7 +7,7 @@
 * Windows 32bit - **Complete**
 * Windows 64bit
 * Simple P2P mode - **Complete**
-* Configuration Property Bag
+* Configuration Property Bag - **Complete**
 * Line Registration - **Complete**
 * Register Keepalive - **Complete** 
 * Transport Protocols (udp,tcp,tls)
