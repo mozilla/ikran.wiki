@@ -5,7 +5,7 @@
 
 For example - "let ikran = window.navigator.service.call".  If the variable "ikran" is then null, Firefox was unable to load the add-on.
 
-### P2P Mode
+### P2P SIP Mode
 * **startP2PMode(dn, callback)**
 
 Starts listening for incoming call by binding on port 5060 (changeable by setProperty of LocalVoipPort).  Prepares 
@@ -16,7 +16,7 @@ the call to placeP2PCall().
 
 Initiates a call to a peer listening with startP2PMode().  "dn" is the identifier used by peer, and "ip" is address of peer.
 
-### Using Proxy Server
+### Using SIP Proxy Server
 * **registerUser(devicename, dn, password, proxyip, callback)**
 * **placeCall(dn, ctx, callback)**
 
