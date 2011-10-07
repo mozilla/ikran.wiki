@@ -10,7 +10,8 @@
 * Configuration Property Bag - **Complete**
 * Line Registration - **Complete**
 * Register Keepalive - **Complete** 
-* Transport Protocols (udp,tcp,tls)
+* Transport Protocols (udp,tcp,tls) - **Complete**
+* Transport Protocols (tls) - **Complete**
 * Basic Call - Audio & Video - **Complete**
 * Hold/Resume 
 * Attended Transfer
