@@ -11,7 +11,7 @@
 * Line Registration - **Complete**
 * Register Keepalive - **Complete** 
 * Transport Protocols (udp,tcp) - **Complete**
-* Transport Protocols (tls) - **Complete**
+* Transport Protocols (tls)
 * Basic Call - Audio & Video - **Complete**
 * Hold/Resume 
 * Attended Transfer
