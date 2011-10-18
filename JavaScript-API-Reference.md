@@ -39,6 +39,12 @@ e.g.  Me.setProperty({"localvoipport": 5061, "remotevoipport": 5061});
 
 e.g.  var version = Me.getProperty("version"); 
 
+### Hold\Resume
+You must be on an active call before you can place a call on hold.
+
+* **holdCall()**
+
+* **resumeCall()**
 
 ### Shutdown
 * **hangupCall()**
