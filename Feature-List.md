@@ -13,7 +13,7 @@
 * Transport Protocols (udp,tcp) - **Complete**
 * Transport Protocols (tls)
 * Basic Call - Audio & Video - **Complete**
-* Hold/Resume 
+* Hold/Resume - **Complete**
 * Attended Transfer
 * Blind transfer 
 * 3 Way Call (locally mixed) 
