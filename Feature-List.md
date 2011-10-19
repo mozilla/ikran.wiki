@@ -24,5 +24,5 @@
 * KPML Digit Dialing 
 * Out of Band DTMF - **Complete**
 * Caller ID Restrictions
-* Music on Hold 
+* Music on Hold - **Complete**
 * IPv6 Support
